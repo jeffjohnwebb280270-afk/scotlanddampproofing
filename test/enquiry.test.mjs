@@ -380,7 +380,7 @@ describe('buildAckEmail', () => {
   });
 
   test('carries the phone number for urgent cases', () => {
-    assert.match(buildAckEmail(lead, CONFIG).text, /07446 522034/);
+    assert.match(buildAckEmail(lead, CONFIG).text, /07366 212425/);
   });
 });
 
