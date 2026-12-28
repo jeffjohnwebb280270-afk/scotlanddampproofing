@@ -379,8 +379,8 @@ describe('buildAckEmail', () => {
     assert.match(buildAckEmail(lead, CONFIG).text, /Thanks Ada/);
   });
 
-  test('leaves out the urgent phone line when no phone is set', () => {
-    assert.doesNotMatch(buildAckEmail(lead, CONFIG).text, /If it's urgent, call/);
+  test('carries the phone number for urgent cases', () => {
+    assert.match(buildAckEmail(lead, CONFIG).text, /07366 212425/);
   });
 });
 
